@@ -1,7 +1,7 @@
 ---
 title: 英語の発音上手くなろうね
 description: 勉強しようね
-date: 2026-11-28
+date: 2026-11-29
 image: /blog/default.webp
 minRead: 3
 ---
